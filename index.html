@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ali Raza — 3D Web, App Dev, Video &amp; Design, Excel &amp; Growth Marketing</title>
+  <meta name="description" content="Portfolio of Ali Raza (@emaliraza) — Web &amp; 3D Developer, App Builder, Video Editor, Graphic Designer, Excel &amp; Microsoft 365 Expert, SEO &amp; Meta Ads Specialist." />
+  <link rel="icon" type="image/png" href="https://avatars.githubusercontent.com/u/96984706?v=4" />
+  <link rel="apple-touch-icon" href="https://avatars.githubusercontent.com/u/96984706?v=4" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Suspended Hanging Pull-Cord Theme Switch -->
+  <button class="pull-cord-wrap" id="theme-cord" type="button" aria-label="Pull cord to toggle light and dark mode" title="Pull cord to switch theme">
+    <span class="cord-line"></span>
+    <span class="cord-ferrule"></span>
+    <span class="cord-knob">
+      <span class="cord-bulb"></span>
+    </span>
+    <span class="cord-hint" id="cord-hint">Dark</span>
+  </button>
+
+  <!-- Responsive Top Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#home" class="mobile-brand" data-nav="home">
+        <span class="avail-dot"></span>
+        <span>Ali Raza</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active" data-nav="home">Home</a>
+        <a href="#doors" class="nav-link" data-open-door="web">Web &amp; 3D Dev</a>
+        <a href="#doors" class="nav-link" data-open-door="app">App Development</a>
+        <a href="#doors" class="nav-link" data-open-door="design">Design &amp; Video</a>
+        <a href="#doors" class="nav-link" data-open-door="growth">Growth &amp; Excel</a>
+        <a href="#doors" class="nav-link" data-open-door="flow">Workflows</a>
+        <a href="#story" class="nav-link" data-nav="story">My Story</a>
+        <a href="#contact" class="nav-link" data-nav="contact">Contact</a>
+      </nav>
+
+      <div class="nav-right">
+        <span class="avail-pill"><i class="avail-dot"></i> Available for work</span>
+        <button type="button" class="mobile-theme-btn" id="mobile-theme-btn" aria-label="Switch Light and Dark theme">
+          <span id="mobile-theme-label">Dark</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <div class="container mobile-drawer-inner">
+        <a href="#home" class="drawer-link" data-nav="home">Home</a>
+        <a href="#doors" class="drawer-link" data-open-door="web">01 · Web &amp; 3D Development</a>
+        <a href="#doors" class="drawer-link" data-open-door="app">02 · App &amp; Software Development</a>
+        <a href="#doors" class="drawer-link" data-open-door="design">03 · Design, Video &amp; Brands</a>
+        <a href="#doors" class="drawer-link" data-open-door="growth">04 · Growth, SEO &amp; Excel M365</a>
+        <a href="#doors" class="drawer-link" data-open-door="flow">05 · Automated Workflows</a>
+        <a href="#story" class="drawer-link" data-nav="story">My Story</a>
+        <a href="#contact" class="drawer-link" data-nav="contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Landing View -->
+  <main id="main-view">
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="ambient-glow hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <div class="eyebrow-tag">
+            <span class="dot-sm"></span>
+            <span>Independent Freelancer</span>
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm Ali.
+            <span class="hero-subline">I am a</span>
+          </h1>
+
+          <!-- 3D Spiral-Bound Flip-Card Notebook -->
+          <div class="spiral-notebook" id="spiral-notebook" role="button" tabindex="0" aria-label="Interactive role flip card, click to flip role">
+            <div class="spiral-rings" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="flip-stage">
+              <div class="flip-card-face current" id="flip-face-current">
+                <span id="flip-role-text">Web &amp; 3D Developer</span>
+              </div>
+              <div class="flip-card-face incoming" id="flip-face-next" aria-hidden="true">
+                <span id="flip-role-next">App Developer</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <button type="button" class="pill-btn pill-primary open-project-modal">
+              <span>Start a project</span>
+              <span class="btn-arrow-circle" aria-hidden="true">→</span>
+            </button>
+            <a href="#doors" class="text-action-link">See my work</a>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="portrait-stage">
+            <img src="https://avatars.githubusercontent.com/u/96984706?v=4" alt="Portrait of Ali Raza" class="hero-portrait" />
+            <a href="#story" class="portrait-badge">
+              <span class="dot-sm"></span>
+              <span>My Story</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero-footer-bar">
+        <span>• AVAILABLE FOR WORK</span>
+        <span>PK · UAE · KSA · USA · GLOBAL PROJECTS</span>
+      </div>
+    </section>
+
+    <!-- 5 Colored Arched Doors Section -->
+    <section id="doors" class="doors-section">
+      <div class="ambient-glow doors-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="doors-header">
+          <div class="eyebrow-tag centered">
+            <span class="dot-sm"></span>
+            <span>Real client projects &amp; shipped products</span>
+          </div>
+          <h2>Magic happens behind the doors</h2>
+          <p class="section-caption">Tap any door to preview what's inside, then step through to explore live case studies and workbooks.</p>
+        </div>
+
+        <div class="doors-stage" id="doors-stage" data-mode="grid">
+          <div class="doors-row" id="doors-row">
+            <!-- Door 1: Web & 3D Dev -->
+            <div class="door-slot" data-door="web">
+              <div class="door-frame">
+                <div class="door-void">
+                  <span>Enter Studio →</span>
+                </div>
+                <button class="door-leaf door-cobalt" type="button" aria-label="Web and 3D Development door">
+                  <span class="door-arch-panel top-panel"></span>
+                  <span class="brass-plate">
+                    <small>01</small>
+                    <strong>WEB &amp; 3D DEV</strong>
+                  </span>
+                  <span class="door-arch-panel bottom-panel"></span>
+                  <span class="brass-handle" aria-hidden="true"></span>
+                </button>
+              </div>
+              <span class="door-hover-pill">Open door →</span>
+            </div>
+
+            <!-- Door 2: App Development -->
+            <div class="door-slot" data-door="app">
+              <div class="door-frame">
+                <div class="door-void">
+                  <span>Enter Studio →</span>
+                </div>
+                <button class="door-leaf door-slate" type="button" aria-label="App and Software Development door">
+                  <span class="door-arch-panel top-panel"></span>
+                  <span class="brass-plate">
+                    <small>02</small>
+                    <strong>APP DEV</strong>
+                  </span>
+                  <span class="door-arch-panel bottom-panel"></span>
+                  <span class="brass-handle" aria-hidden="true"></span>
+                </button>
+              </div>
+              <span class="door-hover-pill">Open door →</span>
+            </div>
+
+            <!-- Door 3: Design & Video -->
+            <div class="door-slot" data-door="design">
+              <div class="door-frame">
+                <div class="door-void">
+                  <span>Enter Studio →</span>
+                </div>
+                <button class="door-leaf door-sage" type="button" aria-label="Design and Video Editing door">
+                  <span class="door-arch-panel top-panel"></span>
+                  <span class="brass-plate">
+                    <small>03</small>
+                    <strong>DESIGN &amp; VIDEO</strong>
+                  </span>
+                  <span class="door-arch-panel bottom-panel"></span>
+                  <span class="brass-handle" aria-hidden="true"></span>
+                </button>
+              </div>
+              <span class="door-hover-pill">Open door →</span>
+            </div>
+
+            <!-- Door 4: Growth & Excel -->
+            <div class="door-slot" data-door="growth">
+              <div class="door-frame">
+                <div class="door-void">
+                  <span>Enter Studio →</span>
+                </div>
+                <button class="door-leaf door-terracotta" type="button" aria-label="SEO, Meta Ads, and Excel M365 door">
+                  <span class="door-arch-panel top-panel"></span>
+                  <span class="brass-plate">
+                    <small>04</small>
+                    <strong>GROWTH &amp; EXCEL</strong>
+                  </span>
+                  <span class="door-arch-panel bottom-panel"></span>
+                  <span class="brass-handle" aria-hidden="true"></span>
+                </button>
+              </div>
+              <span class="door-hover-pill">Open door →</span>
+            </div>
+
+            <!-- Door 5: Automated Workflows -->
+            <div class="door-slot" data-door="flow">
+              <div class="door-frame">
+                <div class="door-void">
+                  <span>Enter Studio →</span>
+                </div>
+                <button class="door-leaf door-plum" type="button" aria-label="Automated Workflows door">
+                  <span class="door-arch-panel top-panel"></span>
+                  <span class="brass-plate">
+                    <small>05</small>
+                    <strong>WORKFLOWS</strong>
+                  </span>
+                  <span class="door-arch-panel bottom-panel"></span>
+                  <span class="brass-handle" aria-hidden="true"></span>
+                </button>
+              </div>
+              <span class="door-hover-pill">Open door →</span>
+            </div>
+          </div>
+
+          <!-- Expanded Door Breakdown Panel -->
+          <aside class="door-detail-panel" id="door-detail-panel" aria-live="polite">
+            <div class="door-detail-inner">
+              <span class="detail-kicker" id="detail-kicker">01 / DISCIPLINE</span>
+              <h3 id="detail-title">Web &amp; 3D Development</h3>
+              <p class="detail-desc" id="detail-desc">Interactive 3D websites, bilingual corporate platforms, and high-converting storefronts.</p>
+              <ul class="detail-list" id="detail-list"></ul>
+              <div class="detail-actions">
+                <button type="button" class="pill-btn pill-primary" id="enter-selected-door">
+                  <span>Step inside</span>
+                  <span class="btn-arrow-circle" aria-hidden="true">→</span>
+                </button>
+                <button type="button" class="pill-btn pill-outline" id="reset-doors-btn">All doors</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline with Mechanical Split-Flap Year Counter -->
+    <section id="story" class="story-section">
+      <div class="ambient-glow story-glow" aria-hidden="true"></div>
+      <div class="container story-grid">
+        <div class="story-sticky">
+          <div class="eyebrow-tag">
+            <span class="dot-sm"></span>
+            <span>My Story</span>
+          </div>
+          <h2>Let's go back in time.</h2>
+
+          <div class="split-flap-year" id="split-flap-year" aria-label="Active milestone year">
+            <div class="flap-digit" data-digit="2"><span>2</span></div>
+            <div class="flap-digit" data-digit="0"><span>0</span></div>
+            <div class="flap-digit" data-digit="2"><span>2</span></div>
+            <div class="flap-digit" data-digit="6"><span>6</span></div>
+          </div>
+
+          <div class="story-meta-bar">
+            <span class="story-range" id="story-range">2025 – PRESENT</span>
+            <span class="story-counter" id="story-counter">01 / 04</span>
+          </div>
+          <div class="story-progress-track">
+            <div class="story-progress-fill" id="story-progress-fill"></div>
+          </div>
+        </div>
+
+        <div class="story-rail">
+          <article class="milestone-item active" data-year="2026" data-range="2025 – PRESENT" data-index="01 / 04" data-pct="25">
+            <span class="rail-dot"></span>
+            <h3>Global Web, E-Commerce, Apps &amp; Growth Systems</h3>
+            <p class="milestone-sub">Independent Builder &amp; Digital Consultant · PK, UAE, UK, USA, Canada &amp; Australia</p>
+            <ul>
+              <li>Built <strong>PinPop (pinpop.lol)</strong>—a cross-platform <strong>Flutter</strong> virtual GPS app and website running across <strong>Android, iOS (iPhone), macOS, Windows PC &amp; Web</strong> with one-click restore, multi-stop route simulation, and local-only privacy.</li>
+              <li>Delivered production WordPress, Shopify, WooCommerce, and custom websites for clients including <strong>PayNest Technologies (UAE)</strong>, <strong>Rohians Cargo (Dubai)</strong>, <strong>The Other 23 Wellness (USA)</strong>, <strong>Handmade Studio &amp; Masjid-e-Bilaal (UK)</strong>, <strong>YNC Pipe Insulation (Canada)</strong>, and <strong>Wenderland Tattoo (Australia)</strong>.</li>
+              <li>Shipped software products including <strong>SparkMind</strong> (intelligent desktop assistant) and a 24/7 bilingual English/Arabic <strong>automated Call Center &amp; Booking Agent</strong>, paired with SEO, Local SEO, Google Ads &amp; Meta Ads growth.</li>
+            </ul>
+          </article>
+
+          <article class="milestone-item" data-year="2025" data-range="2024 – 2025" data-index="02 / 04" data-pct="50">
+            <span class="rail-dot"></span>
+            <h3>Creative, E-Commerce &amp; Growth Work — Scents Enclave</h3>
+            <p class="milestone-sub">Fragrance E-Commerce · scentsenclave.com · @scentsenclavepk</p>
+            <ul>
+              <li>Contributed to <strong>Scents Enclave</strong>, a direct-to-consumer Pakistani fragrance brand with 29 long-wear Signature (30%) and Royal (50%) concentration perfumes.</li>
+              <li>Worked on the Shopify storefront, graphic design, short-form reel edits, Meta Ads acquisition, and technical SEO.</li>
+              <li>Built Excel &amp; Microsoft 365 reporting sheets for inventory and ROAS tracking.</li>
+            </ul>
+          </article>
+
+          <article class="milestone-item" data-year="2024" data-range="2023 – 2024" data-index="03 / 04" data-pct="75">
+            <span class="rail-dot"></span>
+            <h3>Brand Identity, Video Editing &amp; Channel Management</h3>
+            <p class="milestone-sub">Dervaish ki Baithak (Brooklyn, NY) &amp; Clay Handi (Buffalo, NY)</p>
+            <ul>
+              <li>Created a complete 6-part brand identity package for <strong>Dervaish ki Baithak</strong>—logo suite, Nastaliq Urdu &amp; English serif typography, YouTube/TikTok kits, video editing, thumbnails, and publishing.</li>
+              <li>Directed visual content, social media management, and brand storytelling for <strong>Clay Handi</strong> in Buffalo, New York.</li>
+            </ul>
+          </article>
+
+          <article class="milestone-item" data-year="2023" data-range="2022 – 2023" data-index="04 / 04" data-pct="100">
+            <span class="rail-dot"></span>
+            <h3>Web Design, Code &amp; Excel Foundations</h3>
+            <p class="milestone-sub">Multi-Disciplinary Craft · Design Meets Data</p>
+            <ul>
+              <li>Started blending visual design, video editing, and responsive web development with structured Microsoft Excel &amp; 365 reporting systems.</li>
+              <li>Focused on one goal: building work that looks unmistakable and produces real business outcomes.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Project CTA -->
+    <section id="contact" class="cta-section">
+      <div class="container">
+        <div class="cta-card">
+          <div class="ambient-glow cta-glow" aria-hidden="true"></div>
+          <div class="eyebrow-tag">
+            <span class="dot-sm pulse"></span>
+            <span>AVAILABLE FOR NEW WORK</span>
+          </div>
+          <h2 class="cta-headline">
+            Got a project?
+            <span>Let's build it together.</span>
+          </h2>
+          <p class="cta-sub">
+            Whether you need a 3D dynamic website, custom mobile app, brand video &amp; design package, Excel &amp; Microsoft 365 system, or SEO &amp; Meta Ads growth—let's talk.
+          </p>
+          <div class="cta-actions">
+            <button type="button" class="pill-btn pill-primary open-project-modal">
+              <span>Start a project</span>
+              <span class="btn-arrow-circle" aria-hidden="true">→</span>
+            </button>
+            <a href="https://wa.me/923165552529?text=Hi%20Ali%2C%20I%27d%20like%20to%20discuss%20a%20project!" target="_blank" rel="noopener noreferrer" class="pill-btn pill-whatsapp">WhatsApp</a>
+            <a href="mailto:emaliraza8618@gmail.com?subject=Project%20Inquiry" class="pill-btn pill-outline">Email · emaliraza8618@gmail.com</a>
+            <a href="https://www.linkedin.com/in/ali-raza-8bb576408/" target="_blank" rel="noopener noreferrer" class="pill-btn pill-outline">LinkedIn · Ali Raza</a>
+            <a href="https://github.com/emaliraza" target="_blank" rel="noopener noreferrer" class="pill-btn pill-outline">GitHub · @emaliraza</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Dedicated Door Showcase Page View -->
+  <section id="door-showcase-view" class="door-showcase-view" aria-hidden="true">
+    <div class="ambient-glow showcase-glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="showcase-header">
+        <span class="detail-kicker" id="view-kicker">01 / WEB &amp; 3D DEVELOPMENT</span>
+        <h1 id="view-title">Web &amp; 3D Development</h1>
+        <p id="view-subtitle" class="view-subtitle"></p>
+      </div>
+
+      <div class="stacking-cards" id="stacking-cards"></div>
+    </div>
+
+    <button type="button" class="back-doors-pill" id="back-to-doors">
+      <span>←</span>
+      <span>Back to the doors</span>
+    </button>
+  </section>
+
+  <!-- Project Inquiry Modal -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" id="close-modal" aria-label="Close dialog">×</button>
+      <span class="detail-kicker">START A PROJECT</span>
+      <h3 id="modal-title">Tell me what you're building</h3>
+      <form class="contact-form" id="contact-form">
+        <label>
+          <span>Your Name</span>
+          <input type="text" name="name" placeholder="Client or company name" required />
+        </label>
+        <label>
+          <span>Your Email</span>
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          <span>Discipline Needed</span>
+          <select name="service">
+            <option>3D Animation / Dynamic Website</option>
+            <option>App / Software Product Development</option>
+            <option>Automated Workflows (Excel, portals, ads)</option>
+            <option>Video Editing &amp; Graphic Design</option>
+            <option>SEO, Local/Paid SEO &amp; Lead Generation</option>
+            <option>Meta Ads &amp; Social Media Marketing</option>
+            <option>Excel &amp; Microsoft 365 Dashboards</option>
+          </select>
+        </label>
+        <label>
+          <span>Project Brief</span>
+          <textarea name="message" rows="3" placeholder="Goals, timeline, or reference links..." required></textarea>
+        </label>
+        <button type="submit" class="pill-btn pill-primary full-width">
+          <span>Send Project Brief via WhatsApp</span>
+          <span class="btn-arrow-circle" aria-hidden="true">→</span>
+        </button>
+        <a href="https://wa.me/923165552529?text=Hi%20Ali%2C%20I%27d%20like%20to%20discuss%20a%20project!" target="_blank" rel="noopener noreferrer" class="pill-btn pill-whatsapp full-width">Chat Directly on WhatsApp</a>
+        <a href="mailto:emaliraza8618@gmail.com?subject=Project%20Inquiry" class="pill-btn pill-outline full-width">Email · emaliraza8618@gmail.com</a>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- On-Site Case Study Modal (Zero External Redirects) -->
+  <div class="modal-backdrop" id="case-study-modal" aria-hidden="true">
+    <div class="modal-card case-study-card" role="dialog" aria-modal="true" aria-labelledby="cs-title">
+      <button type="button" class="modal-close" id="close-case-study" aria-label="Close case study">×</button>
+      <span class="detail-kicker" id="cs-eyebrow">CASE STUDY</span>
+      <h3 id="cs-title">Project Title</h3>
+      <p class="cs-sub" id="cs-sub"></p>
+      <div class="cs-img-wrap">
+        <img id="cs-img" src="" alt="" />
+      </div>
+      <p class="cs-desc" id="cs-desc"></p>
+      <div class="cs-section-label">Key Deliverables &amp; Contribution</div>
+      <ul class="cs-bullets" id="cs-bullets"></ul>
+      <div class="stack-tags cs-tags" id="cs-tags"></div>
+      <div class="cs-actions">
+        <button type="button" class="pill-btn pill-primary open-project-modal" id="cs-inquire-btn">
+          <span>Request similar project</span>
+          <span class="btn-arrow-circle" aria-hidden="true">→</span>
+        </button>
+        <a href="https://wa.me/923165552529?text=Hi%20Ali%2C%20I%20saw%20a%20case%20study%20on%20your%20portfolio%20and%20want%20to%20discuss%20a%20similar%20project!" target="_blank" rel="noopener noreferrer" class="pill-btn pill-whatsapp">WhatsApp</a>
+        <a href="mailto:emaliraza8618@gmail.com?subject=Similar%20Project%20Inquiry" class="pill-btn pill-outline">Email · emaliraza8618@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cursor-following door pill (reel-style hover) -->
+  <span class="door-cursor-pill" id="door-cursor-pill" aria-hidden="true">Open the door</span>
+
+  <!-- Image Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button type="button" class="modal-close" id="lightbox-close" aria-label="Close image preview">×</button>
+    <img id="lightbox-img" src="" alt="" />
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Ali Raza (@emaliraza)</span>
+      <span>Scents Enclave · 3D Web · Apps · Design · Excel &amp; M365 · SEO &amp; Meta Ads</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
